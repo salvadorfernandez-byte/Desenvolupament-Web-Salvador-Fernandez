@@ -1,16 +1,16 @@
 /* Set up colour palette and fonts using variables */
 
 :root {
-  --primary: #ffffff;
+  --primary: #9eab54;
   --secondary: #aa076b;
   --tertiary: #000428; /*#3a96dd;*/
-  --page: #ffffff;
+  --page: #9c8f50;
   --onprimary: #664300;
   --onsecondary: #664300;
-  --ontertiary: #ffffff;
+  --ontertiary: #b8ce58;
   --onpage: #000000;
   --detail: #ffb88c;
-  --detail2: #004e92;
+  --detail2: #ecafe9;
 
   --body-font: 1.1rem Verdana, sans-serif;
   --header-font: lighter 3rem Lato, sans-serif;
